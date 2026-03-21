@@ -19,5 +19,22 @@ body{
     transition: all 0.2s ease;
 }
 #add:hover{
-    transform: scaleX(1.3);
+    transform: scale(1.1) translateY(3px);
+}
+
+@keyframes error{
+
+    30%{
+        transform: translateX(10px);
+    }
+    70%{
+        transform: translateX(-10px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+
+.error{
+    animation: error 0.5s;
 }
