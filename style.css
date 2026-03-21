@@ -1,0 +1,23 @@
+li{
+    display: flex;
+}
+.remove{
+    padding:0px;
+    margin-left: 10px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+#add{
+    border: none;
+    border-radius: 20px;
+    background-color: gray;
+    color: white;
+    padding: 2px 15px;
+    transition: all 0.2s ease;
+}
+#add:hover{
+    transform: scaleX(1.3);
+}
